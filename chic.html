@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHIC – Your Beauty. Your Style.</title>
+<meta name="description" content="CHIC: premium makeup, skincare, haircare and fragrance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="chic.css">
+</head>
+<body>
+
+<!-- ============ TOP ANNOUNCEMENT BAR ============ -->
+<div class="topbar">Free shipping on orders above ₹699 &nbsp;|&nbsp; Use code <strong>CHIC10</strong> for 10% off</div>
+
+<!-- ============ NAVIGATION BAR ============ -->
+<header class="navbar" id="home">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">CHIC<span>.</span></a>
+
+    <!-- Checkbox trick: opens the mobile menu without JavaScript -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger" aria-label="Open menu">☰</label>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#categories">Makeup</a>
+      <a href="#categories">Skincare</a>
+      <a href="#categories">Haircare</a>
+      <a href="#categories">Fragrance</a>
+      <a href="#brands">Brands</a>
+      <a href="#offers">Offers</a>
+    </nav>
+
+    <form class="search" action="#">
+      <input type="search" placeholder="Search for products, brands…" aria-label="Search">
+      <button type="submit" aria-label="Search">🔍</button>
+    </form>
+
+    <div class="nav-actions">
+      <a href="#newsletter" class="login">Login / Sign Up</a>
+      <a href="#bestsellers" class="bag" aria-label="Shopping bag">🛍️<span class="count">0</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">New Season · New You</p>
+      <h1>Discover Your <em>Beauty Era</em></h1>
+      <p class="sub">Everything you love, all in one place.</p>
+      <a href="#trending" class="btn btn-rose">Shop Now</a>
+      <p class="tagline">Your Beauty. Your Style.</p>
+    </div>
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80" alt="Makeup palette and brushes"></div>
+  </div>
+</section>
+
+<!-- ============ SHOP BY CATEGORY ============ -->
+<section class="section container" id="categories">
+  <h2 class="title">Shop by Category</h2>
+  <div class="cat-grid">
+<a href="#trending" class="cat-card"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=500&q=80" alt="Makeup" loading="lazy"><span>Makeup</span></a>
+<a href="#trending" class="cat-card"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80" alt="Skincare" loading="lazy"><span>Skincare</span></a>
+<a href="#trending" class="cat-card"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=80" alt="Haircare" loading="lazy"><span>Haircare</span></a>
+<a href="#trending" class="cat-card"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=500&q=80" alt="Fragrance" loading="lazy"><span>Fragrance</span></a>
+<a href="#trending" class="cat-card"><img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=500&q=80" alt="Bath & Body" loading="lazy"><span>Bath & Body</span></a>
+<a href="#trending" class="cat-card"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=500&q=80" alt="Beauty Tools" loading="lazy"><span>Beauty Tools</span></a>
+  </div>
+</section>
+
+<!-- ============ TRENDING PRODUCTS ============ -->
+<section class="section container" id="trending">
+  <h2 class="title">Trending Products</h2>
+  <div class="product-grid">
+<article class="product-card">
+  <div class="product-img"><span class="tag">Hot</span><span class="off">20% OFF</span><img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80" alt="Velvet Matte Lipstick" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Maybelline</p><h3>Velvet Matte Lipstick</h3>
+  <p class="price">₹549 <del>₹686</del></p>
+  <p class="stars" aria-label="4.5 out of 5">★★★★☆ <small>(4.5)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="off">15% OFF</span><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Vitamin C Face Serum" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Minimalist</p><h3>Vitamin C Face Serum</h3>
+  <p class="price">₹599 <del>₹705</del></p>
+  <p class="stars" aria-label="4.6 out of 5">★★★★☆ <small>(4.6)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">New</span><span class="off">30% OFF</span><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Rose Glow Eyeshadow Palette" loading="lazy"></div>
+  <div class="product-info"><p class="brand">CHIC Studio</p><h3>Rose Glow Eyeshadow Palette</h3>
+  <p class="price">₹999 <del>₹1427</del></p>
+  <p class="stars" aria-label="4.4 out of 5">★★★★☆ <small>(4.4)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="off">25% OFF</span><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" alt="Eau de Rose Perfume 50ml" loading="lazy"></div>
+  <div class="product-info"><p class="brand">CHIC Parfums</p><h3>Eau de Rose Perfume 50ml</h3>
+  <p class="price">₹1499 <del>₹1999</del></p>
+  <p class="stars" aria-label="4.7 out of 5">★★★★☆ <small>(4.7)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="off">10% OFF</span><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Argan Repair Hair Oil" loading="lazy"></div>
+  <div class="product-info"><p class="brand">L’Oréal Paris</p><h3>Argan Repair Hair Oil</h3>
+  <p class="price">₹449 <del>₹499</del></p>
+  <p class="stars" aria-label="4.3 out of 5">★★★★☆ <small>(4.3)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="off">18% OFF</span><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Hydra Dew Moisturiser" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Lakmé</p><h3>Hydra Dew Moisturiser</h3>
+  <p class="price">₹349 <del>₹426</del></p>
+  <p class="stars" aria-label="4.2 out of 5">★★★★☆ <small>(4.2)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">Hot</span><span class="off">12% OFF</span><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Flawless Foundation" loading="lazy"></div>
+  <div class="product-info"><p class="brand">MAC</p><h3>Flawless Foundation</h3>
+  <p class="price">₹2499 <del>₹2840</del></p>
+  <p class="stars" aria-label="4.5 out of 5">★★★★☆ <small>(4.5)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="off">10% OFF</span><img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80" alt="Gentle Foaming Cleanser" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Minimalist</p><h3>Gentle Foaming Cleanser</h3>
+  <p class="price">₹299 <del>₹332</del></p>
+  <p class="stars" aria-label="4.4 out of 5">★★★★☆ <small>(4.4)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+  </div>
+</section>
+
+<!-- ============ TRENDING BRANDS ============ -->
+<section class="section brands-wrap" id="brands">
+  <div class="container">
+    <h2 class="title">Trending Brands</h2>
+    <div class="brand-grid">
+<a href="#trending" class="brand-card">Maybelline</a>
+<a href="#trending" class="brand-card">L’Oréal Paris</a>
+<a href="#trending" class="brand-card">Lakmé</a>
+<a href="#trending" class="brand-card">Nykaa Cosmetics</a>
+<a href="#trending" class="brand-card">MAC</a>
+<a href="#trending" class="brand-card">Minimalist</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECIAL OFFERS ============ -->
+<section class="section container" id="offers">
+  <h2 class="title">Special Offers</h2>
+  <div class="offer-grid">
+    <div class="offer offer-1"><p>Winter Sale</p><h3>Up to 50% Off</h3><span>On skincare essentials</span><a href="#trending" class="btn btn-light">Grab Deal</a></div>
+    <div class="offer offer-2"><p>Buy 2 Get 1</p><h3>Lip Love</h3><span>Lipsticks, glosses &amp; liners</span><a href="#trending" class="btn btn-light">Shop Lips</a></div>
+    <div class="offer offer-3"><p>Gift Sets</p><h3>Flat 30% Off</h3><span>Perfect for the festive season</span><a href="#trending" class="btn btn-light">Explore</a></div>
+  </div>
+</section>
+
+<!-- ============ BESTSELLERS ============ -->
+<section class="section container" id="bestsellers">
+  <h2 class="title">Bestsellers</h2>
+  <div class="product-grid grid-4">
+<article class="product-card">
+  <div class="product-img"><span class="tag">Bestseller</span><span class="off">10% OFF</span><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80" alt="Niacinamide 10% Serum" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Minimalist</p><h3>Niacinamide 10% Serum</h3>
+  <p class="price">₹549 <del>₹610</del></p>
+  <p class="stars" aria-label="4.8 out of 5">★★★★☆ <small>(4.8)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">Bestseller</span><span class="off">5% OFF</span><img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80" alt="Ruby Woo Style Lipstick" loading="lazy"></div>
+  <div class="product-info"><p class="brand">MAC</p><h3>Ruby Woo Style Lipstick</h3>
+  <p class="price">₹1999 <del>₹2104</del></p>
+  <p class="stars" aria-label="4.7 out of 5">★★★★☆ <small>(4.7)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">Bestseller</span><span class="off">22% OFF</span><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80" alt="Kajal & Liner Duo" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Lakmé</p><h3>Kajal & Liner Duo</h3>
+  <p class="price">₹299 <del>₹383</del></p>
+  <p class="stars" aria-label="4.6 out of 5">★★★★☆ <small>(4.6)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">Bestseller</span><span class="off">15% OFF</span><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Sunscreen SPF 50" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Minimalist</p><h3>Sunscreen SPF 50</h3>
+  <p class="price">₹399 <del>₹469</del></p>
+  <p class="stars" aria-label="4.5 out of 5">★★★★☆ <small>(4.5)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+  </div>
+</section>
+
+<!-- ============ NEW ARRIVALS ============ -->
+<section class="section container" id="new">
+  <h2 class="title">New Arrivals</h2>
+  <div class="product-grid grid-4">
+<article class="product-card">
+  <div class="product-img"><span class="tag">New</span><span class="off">10% OFF</span><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Golden Hour Highlighter" loading="lazy"></div>
+  <div class="product-info"><p class="brand">CHIC Studio</p><h3>Golden Hour Highlighter</h3>
+  <p class="price">₹799 <del>₹888</del></p>
+  <p class="stars" aria-label="4.3 out of 5">★★★★☆ <small>(4.3)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">New</span><span class="off">20% OFF</span><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" alt="Blush Petal Mist" loading="lazy"></div>
+  <div class="product-info"><p class="brand">CHIC Parfums</p><h3>Blush Petal Mist</h3>
+  <p class="price">₹899 <del>₹1124</del></p>
+  <p class="stars" aria-label="4.4 out of 5">★★★★☆ <small>(4.4)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">New</span><span class="off">12% OFF</span><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Peptide Night Cream" loading="lazy"></div>
+  <div class="product-info"><p class="brand">Lakmé</p><h3>Peptide Night Cream</h3>
+  <p class="price">₹699 <del>₹794</del></p>
+  <p class="stars" aria-label="4.2 out of 5">★★★★☆ <small>(4.2)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+<article class="product-card">
+  <div class="product-img"><span class="tag">New</span><span class="off">8% OFF</span><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Silk Shine Shampoo" loading="lazy"></div>
+  <div class="product-info"><p class="brand">L’Oréal Paris</p><h3>Silk Shine Shampoo</h3>
+  <p class="price">₹399 <del>₹434</del></p>
+  <p class="stars" aria-label="4.1 out of 5">★★★★☆ <small>(4.1)</small></p>
+  <button class="btn btn-dark">Add to Bag</button></div></article>
+  </div>
+</section>
+
+<!-- ============ CUSTOMER REVIEWS ============ -->
+<section class="section reviews-wrap" id="reviews">
+  <div class="container">
+    <h2 class="title">Customer Reviews</h2>
+    <div class="review-grid">
+<blockquote class="review"><p class="stars">★★★★★</p><p>“The serum made my skin glow in two weeks. Fast delivery and lovely packaging!”</p><footer><strong>Ananya S.</strong> · Mumbai</footer></blockquote>
+<blockquote class="review"><p class="stars">★★★★★</p><p>“Shades are true to the photos. The lipstick lasts all day.”</p><footer><strong>Riya K.</strong> · Bengaluru</footer></blockquote>
+<blockquote class="review"><p class="stars">★★★★★</p><p>“Great prices and genuine products. My go-to beauty store now.”</p><footer><strong>Meera P.</strong> · Delhi</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEAUTY TIPS ============ -->
+<section class="section container" id="tips">
+  <h2 class="title">Beauty Tips</h2>
+  <div class="tip-grid">
+<article class="tip"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Build a simple 3-step routine" loading="lazy"><div><span class="tag-inline">Skincare</span><h3>Build a simple 3-step routine</h3><p>Cleanse, moisturise and protect with SPF every morning.</p><a href="#tips" class="link">Read more →</a></div></article>
+<article class="tip"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Get a dewy base in minutes" loading="lazy"><div><span class="tag-inline">Makeup</span><h3>Get a dewy base in minutes</h3><p>Prep with serum, then tap foundation with a damp sponge.</p><a href="#tips" class="link">Read more →</a></div></article>
+<article class="tip"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Oil your hair the right way" loading="lazy"><div><span class="tag-inline">Haircare</span><h3>Oil your hair the right way</h3><p>Warm the oil and massage the scalp gently before washing.</p><a href="#tips" class="link">Read more →</a></div></article>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter" id="newsletter">
+  <div class="container">
+    <h2>Join the CHIC Club</h2>
+    <p>Get beauty tips, early access to sales and 10% off your first order.</p>
+    <form class="news-form" action="#">
+      <input type="email" placeholder="Enter your email address" required aria-label="Email">
+      <button type="submit" class="btn btn-rose">Subscribe</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="about">
+  <div class="container footer-grid">
+    <div><a href="#home" class="logo light">CHIC<span>.</span></a><p>Your Beauty. Your Style.</p>
+      <p class="small">A college frontend project. Not a real store.</p></div>
+    <div><h4>Company</h4><a href="#about">About Us</a><a href="#contact">Contact</a><a href="#faqs">FAQs</a><a href="#privacy">Privacy Policy</a></div>
+    <div id="contact"><h4>Contact</h4><p>support@chic.example</p><p>+91 98765 43210</p><p>Mumbai, India</p></div>
+    <div><h4>Follow Us</h4><div class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">X</a></div></div>
+  </div>
+  <p class="copy" id="privacy">© 2026 CHIC. All rights reserved. · <span id="faqs">FAQs</span> · Privacy Policy</p>
+</footer>
+</body>
+</html>
